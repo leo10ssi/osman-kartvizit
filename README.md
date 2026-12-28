@@ -1,0 +1,2 @@
+# osman-kartvizit
+QR
